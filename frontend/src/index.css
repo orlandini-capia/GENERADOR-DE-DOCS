@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #06132b;
+  --color-navy-900: #0a1e40;
+  --color-navy-800: #0f2d5e;
+  --color-navy-700: #194182;
+  --color-gold-600: #9f7822;
+  --color-gold-500: #c29534;
+  --color-gold-400: #d9b056;
+  --color-gold-100: #fbf5e6;
+}
+
+/* Scrollbar sutil y limpio */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
